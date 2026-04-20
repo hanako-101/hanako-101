@@ -134,7 +134,7 @@ https://github.com/hanako-101" target="_blank">
 
 
 
-### CTF Challenge: INSEC 2026 (INSIAS Rabat)  
+### CTF Challenge: INSEC 2026 (INSIAS Rabat) (fatal = me ) 
 <img src="https://github.com/user-attachments/assets/3604e83b-766d-4b3a-b685-4d44b9bcf6c0" align="left" height="" width="600" />  
   
 
