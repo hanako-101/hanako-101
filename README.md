@@ -6,7 +6,7 @@
 
 
 ### Hi, I'm Chaimae! 👋  
-### *<div align="center">I'm a Master's student in Cybersecurity & AI (IAC) and a dedicated CTF player. I'm a Web Pentesting lover at heart <3, but I'm always down for some Mathematical Analysis, Forensics, or Misc challenges on the side—if it's got logic and needs some deep investigation, I'm all over it! </div>*  
+### *<div align="center">I'm a Master's student in Cybersecurity & AI (CIA) and a dedicated CTF player. I'm a Web Pentesting lover at heart <3, but I'm always down for some Mathematical Analysis, Forensics, or Misc challenges on the side—if it's got logic and needs some deep investigation, I'm all over it! </div>*  
   
 
 
